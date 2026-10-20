@@ -1,4 +1,4 @@
-Welcome to the AegisEditor wiki, this proget is not affiliated nor with MonolithSoft or Nintendo!
+Welcome to the AegisEditor wiki, this project is not affiliated nor with MonolithSoft or Nintendo!
 
 ## Core Concepts
 <img width="1360" height="740" alt="client_side_schematic_flow" src="https://github.com/user-attachments/assets/9a274f52-1cb0-414c-8ce8-3b06ddb53cfd" />
