@@ -1,4 +1,4 @@
-Welcome to the AegisEditor wiki, this project is not affiliated nor with MonolithSoft or Nintendo!
+Welcome to the AegisEditor wiki, this project is not affiliated nor with MonolithSoft or Nintendo!<br>
 Read the ReadME to learn how to install it
 
 ## Core Concepts
