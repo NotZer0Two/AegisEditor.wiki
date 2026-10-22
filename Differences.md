@@ -6,6 +6,8 @@ If you're coming from MER, a lot will feel familiar: you build in Unity, export,
 
 With MER, a schematic is a set of real toys on the server, and everyone gets all of them. In Aegis, objects are only sent to the players you choose. You can show a schematic to one player, a team or everyone, and change that mid-round. Updates (movement, color, text) only go to receivers within range and have the best performance both for a client and a server via this concept.
 
+What this means is that the server has no objects really other than the structure and the colliders keeping the TPS stable
+
 Doors, waypoints, item spawners and asset spawners still have to exist on the server, so Aegis hides them from non-receivers instead.
 
 ## Bundles instead of JSON
